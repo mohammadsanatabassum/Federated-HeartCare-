@@ -1,0 +1,218 @@
+[
+    {
+        "timestamp": "2026-01-08T15:53:43.225924",
+        "metric": "cholesterol",
+        "value": 207.0,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T16:25:43.225924",
+        "metric": "resting_hr",
+        "value": 72.0,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T16:25:43.225924",
+        "metric": "blood_pressure",
+        "value": 112.3,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T17:29:43.225924",
+        "metric": "cholesterol",
+        "value": 204.6,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T18:01:43.225924",
+        "metric": "resting_hr",
+        "value": 73.8,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T18:01:43.225924",
+        "metric": "blood_pressure",
+        "value": 115.0,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T18:33:43.225924",
+        "metric": "cholesterol",
+        "value": 202.1,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T19:37:43.225924",
+        "metric": "resting_hr",
+        "value": 75.9,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T19:37:43.225924",
+        "metric": "blood_pressure",
+        "value": 108.5,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T19:37:43.225924",
+        "metric": "cholesterol",
+        "value": 209.9,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T20:41:43.225924",
+        "metric": "blood_pressure",
+        "value": 110.1,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T20:41:43.225924",
+        "metric": "cholesterol",
+        "value": 219.4,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T21:13:43.225924",
+        "metric": "resting_hr",
+        "value": 78.7,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T21:45:43.225924",
+        "metric": "cholesterol",
+        "value": 230.1,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T22:17:43.225924",
+        "metric": "resting_hr",
+        "value": 82.5,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T22:17:43.225924",
+        "metric": "blood_pressure",
+        "value": 116.0,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T22:49:43.225924",
+        "metric": "cholesterol",
+        "value": 249.5,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T23:21:43.225924",
+        "metric": "resting_hr",
+        "value": 85.9,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T23:53:43.225924",
+        "metric": "blood_pressure",
+        "value": 117.2,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-08T23:53:43.225924",
+        "metric": "cholesterol",
+        "value": 259.7,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T00:25:43.225924",
+        "metric": "resting_hr",
+        "value": 89.9,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T00:57:43.225924",
+        "metric": "blood_pressure",
+        "value": 111.9,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T00:57:43.225924",
+        "metric": "cholesterol",
+        "value": 281.0,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T01:29:43.225924",
+        "metric": "resting_hr",
+        "value": 92.3,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T02:33:43.225924",
+        "metric": "resting_hr",
+        "value": 94.7,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T02:33:43.225924",
+        "metric": "blood_pressure",
+        "value": 113.3,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T02:33:43.225924",
+        "metric": "cholesterol",
+        "value": 294.1,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T03:37:43.225924",
+        "metric": "resting_hr",
+        "value": 99.0,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T03:37:43.225924",
+        "metric": "blood_pressure",
+        "value": 117.0,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T03:37:43.225924",
+        "metric": "cholesterol",
+        "value": 299.4,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T04:41:43.225924",
+        "metric": "resting_hr",
+        "value": 101.8,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T05:45:43.225924",
+        "metric": "blood_pressure",
+        "value": 121.9,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T06:17:43.225924",
+        "metric": "resting_hr",
+        "value": 105.5,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T06:49:43.225924",
+        "metric": "cholesterol",
+        "value": 289.2,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T07:21:43.225924",
+        "metric": "resting_hr",
+        "value": 109.3,
+        "drift_type": "change_detected"
+    },
+    {
+        "timestamp": "2026-01-09T07:21:43.225924",
+        "metric": "blood_pressure",
+        "value": 126.1,
+        "drift_type": "change_detected"
+    }
+]

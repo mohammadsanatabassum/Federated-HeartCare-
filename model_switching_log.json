@@ -1,0 +1,4381 @@
+{
+    "switch_log": [
+        {
+            "timestamp": "2026-01-08T15:56:31.819877",
+            "old_model": "athletic",
+            "new_model": "typical",
+            "trigger": "drift_detected",
+            "resting_hr": 129.5
+        }
+    ],
+    "predictions_log": [
+        {
+            "timestamp": "2026-01-08T14:53:31.799751",
+            "data_point": {
+                "age": 63.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 145.0,
+                "chol": 233.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 150.0,
+                "exang": 0.0,
+                "oldpeak": 2.3,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 6.0,
+                "resting_hr": 98.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7823806340808815,
+                    0.21761936591911843
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T14:54:31.800495",
+            "data_point": {
+                "age": 67.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 160.0,
+                "chol": 286.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 108.0,
+                "exang": 1.0,
+                "oldpeak": 1.5,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 3.0,
+                "resting_hr": 88.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.01121946027274312,
+                    0.9887805397272569
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T14:55:31.800907",
+            "data_point": {
+                "age": 56.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 236.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 178.0,
+                "exang": 0.0,
+                "oldpeak": 0.8,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 99.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9905499450745157,
+                    0.009450054925484303
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T14:56:31.801222",
+            "data_point": {
+                "age": 57.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 120.0,
+                "chol": 354.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 163.0,
+                "exang": 1.0,
+                "oldpeak": 0.6,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 83.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9277780838063183,
+                    0.07222191619368167
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T14:57:31.801530",
+            "data_point": {
+                "age": 57.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 192.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 148.0,
+                "exang": 0.0,
+                "oldpeak": 0.4,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 6.0,
+                "resting_hr": 85.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8984906244462015,
+                    0.10150937555379844
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T14:58:31.801815",
+            "data_point": {
+                "age": 56.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 140.0,
+                "chol": 294.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 153.0,
+                "exang": 0.0,
+                "oldpeak": 1.3,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 97.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9330338539576278,
+                    0.06696614604237218
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T14:59:31.802125",
+            "data_point": {
+                "age": 56.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 130.0,
+                "chol": 256.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 142.0,
+                "exang": 1.0,
+                "oldpeak": 0.6,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 6.0,
+                "resting_hr": 102.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9499347709584627,
+                    0.05006522904153734
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:00:31.802463",
+            "data_point": {
+                "age": 44.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 263.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 173.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 86.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.960334983003187,
+                    0.03966501699681306
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:01:31.802758",
+            "data_point": {
+                "age": 57.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 150.0,
+                "chol": 168.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 174.0,
+                "exang": 0.0,
+                "oldpeak": 1.6,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 85.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9971315977562416,
+                    0.002868402243758348
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:02:31.803039",
+            "data_point": {
+                "age": 54.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 239.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 160.0,
+                "exang": 0.0,
+                "oldpeak": 1.2,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 87.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9200718487431008,
+                    0.07992815125689917
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:03:31.803360",
+            "data_point": {
+                "age": 48.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 130.0,
+                "chol": 275.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 139.0,
+                "exang": 0.0,
+                "oldpeak": 0.2,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 94.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9965718528011988,
+                    0.00342814719880122
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:04:31.803719",
+            "data_point": {
+                "age": 49.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 130.0,
+                "chol": 266.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 171.0,
+                "exang": 0.0,
+                "oldpeak": 0.6,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 102.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9935462605553579,
+                    0.006453739444642098
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:05:31.804026",
+            "data_point": {
+                "age": 58.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 284.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 160.0,
+                "exang": 0.0,
+                "oldpeak": 1.8,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 98.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7674013309643422,
+                    0.2325986690356578
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:06:31.804337",
+            "data_point": {
+                "age": 60.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 130.0,
+                "chol": 206.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 132.0,
+                "exang": 1.0,
+                "oldpeak": 2.4,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 87.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.20910881155328098,
+                    0.790891188446719
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:07:31.804638",
+            "data_point": {
+                "age": 50.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 120.0,
+                "chol": 219.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 158.0,
+                "exang": 0.0,
+                "oldpeak": 1.6,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 91.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9975806939013604,
+                    0.002419306098639568
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:08:31.804919",
+            "data_point": {
+                "age": 58.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 120.0,
+                "chol": 340.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 172.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 93.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9970005578969611,
+                    0.0029994421030389577
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:09:31.805214",
+            "data_point": {
+                "age": 66.0,
+                "sex": 0.0,
+                "cp": 1.0,
+                "trestbps": 150.0,
+                "chol": 226.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 114.0,
+                "exang": 0.0,
+                "oldpeak": 2.6,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 95.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9612733662766397,
+                    0.03872663372336024
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:10:31.805516",
+            "data_point": {
+                "age": 60.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 117.0,
+                "chol": 230.0,
+                "fbs": 1.0,
+                "restecg": 0.0,
+                "thalach": 160.0,
+                "exang": 1.0,
+                "oldpeak": 1.4,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 104.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9566233886411762,
+                    0.043376611358823786
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:11:31.805798",
+            "data_point": {
+                "age": 42.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 226.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 178.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 107.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9990156950253766,
+                    0.0009843049746234148
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:12:31.806084",
+            "data_point": {
+                "age": 55.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 132.0,
+                "chol": 353.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 132.0,
+                "exang": 1.0,
+                "oldpeak": 1.2,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 93.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.14419734508162296,
+                    0.855802654918377
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:13:31.806376",
+            "data_point": {
+                "age": 40.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 140.0,
+                "chol": 199.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 178.0,
+                "exang": 1.0,
+                "oldpeak": 1.4,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 95.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9987687418003551,
+                    0.001231258199644922
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:14:31.806670",
+            "data_point": {
+                "age": 61.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 130.0,
+                "chol": 330.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 169.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 97.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9143013409730343,
+                    0.08569865902696566
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:15:31.807000",
+            "data_point": {
+                "age": 50.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 150.0,
+                "chol": 243.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 128.0,
+                "exang": 0.0,
+                "oldpeak": 2.6,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 105.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.4489321631146682,
+                    0.5510678368853318
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:16:31.807334",
+            "data_point": {
+                "age": 41.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 105.0,
+                "chol": 198.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 168.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 106.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9999675361808232,
+                    3.246381917674657e-05
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:17:31.807673",
+            "data_point": {
+                "age": 65.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 120.0,
+                "chol": 177.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 140.0,
+                "exang": 0.0,
+                "oldpeak": 0.4,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 111.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9745806215497363,
+                    0.025419378450263614
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:18:31.808002",
+            "data_point": {
+                "age": 50.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 140.0,
+                "chol": 233.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 163.0,
+                "exang": 0.0,
+                "oldpeak": 0.6,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 100.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.6456195635542691,
+                    0.3543804364457309
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:19:31.808351",
+            "data_point": {
+                "age": 54.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 125.0,
+                "chol": 273.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 152.0,
+                "exang": 0.0,
+                "oldpeak": 0.5,
+                "slope": 3.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 98.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7971638937085863,
+                    0.20283610629141371
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:20:31.808661",
+            "data_point": {
+                "age": 51.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 125.0,
+                "chol": 213.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 125.0,
+                "exang": 1.0,
+                "oldpeak": 1.4,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 106.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9117462586502365,
+                    0.08825374134976346
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:21:31.809004",
+            "data_point": {
+                "age": 46.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 142.0,
+                "chol": 177.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 160.0,
+                "exang": 1.0,
+                "oldpeak": 1.4,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 109.0,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9958115070087243,
+                    0.004188492991275712
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:22:31.809290",
+            "data_point": {
+                "age": 54.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 135.0,
+                "chol": 304.0,
+                "fbs": 1.0,
+                "restecg": 0.0,
+                "thalach": 170.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 104.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9991610181922681,
+                    0.0008389818077318681
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:23:31.809611",
+            "data_point": {
+                "age": 54.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 150.0,
+                "chol": 232.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 165.0,
+                "exang": 0.0,
+                "oldpeak": 1.6,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 97.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8395569708137984,
+                    0.1604430291862016
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:24:31.809896",
+            "data_point": {
+                "age": 59.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 170.0,
+                "chol": 326.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 140.0,
+                "exang": 1.0,
+                "oldpeak": 3.4,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 114.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.0728205230867095,
+                    0.9271794769132905
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:25:31.810205",
+            "data_point": {
+                "age": 62.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 120.0,
+                "chol": 267.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 99.0,
+                "exang": 1.0,
+                "oldpeak": 1.8,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 99.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.018127773833580108,
+                    0.9818722261664199
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:26:31.810497",
+            "data_point": {
+                "age": 65.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 110.0,
+                "chol": 248.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 158.0,
+                "exang": 0.0,
+                "oldpeak": 0.6,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 6.0,
+                "resting_hr": 101.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7356964762050571,
+                    0.264303523794943
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:27:31.810779",
+            "data_point": {
+                "age": 44.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 110.0,
+                "chol": 197.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 177.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 101.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9977634279357724,
+                    0.00223657206422753
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:28:31.811072",
+            "data_point": {
+                "age": 65.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 160.0,
+                "chol": 360.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 151.0,
+                "exang": 0.0,
+                "oldpeak": 0.8,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 117.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7201181740515545,
+                    0.2798818259484455
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:29:31.811381",
+            "data_point": {
+                "age": 60.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 125.0,
+                "chol": 258.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 141.0,
+                "exang": 1.0,
+                "oldpeak": 2.8,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 106.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5222396195243657,
+                    0.47776038047563435
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:30:31.811693",
+            "data_point": {
+                "age": 58.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 150.0,
+                "chol": 270.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 111.0,
+                "exang": 1.0,
+                "oldpeak": 0.8,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 102.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.15727705163335415,
+                    0.8427229483666459
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:31:31.811983",
+            "data_point": {
+                "age": 39.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 140.0,
+                "chol": 321.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 182.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 102.0,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.963324571187101,
+                    0.036675428812899
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:32:31.812261",
+            "data_point": {
+                "age": 44.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 140.0,
+                "chol": 235.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 180.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 102.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9867578721990169,
+                    0.01324212780098308
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:33:31.812555",
+            "data_point": {
+                "age": 66.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 120.0,
+                "chol": 302.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 151.0,
+                "exang": 0.0,
+                "oldpeak": 0.4,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 114.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7482219169864177,
+                    0.25177808301358223
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:34:31.812836",
+            "data_point": {
+                "age": 62.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 160.0,
+                "chol": 164.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 145.0,
+                "exang": 0.0,
+                "oldpeak": 6.2,
+                "slope": 3.0,
+                "ca": 3.0,
+                "thal": 7.0,
+                "resting_hr": 114.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.02489530392066941,
+                    0.9751046960793306
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:35:31.813122",
+            "data_point": {
+                "age": 62.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 130.0,
+                "chol": 231.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 146.0,
+                "exang": 0.0,
+                "oldpeak": 1.8,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 7.0,
+                "resting_hr": 113.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.06076372161795707,
+                    0.9392362783820429
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:36:31.813405",
+            "data_point": {
+                "age": 63.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 135.0,
+                "chol": 252.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 172.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 119.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9982740439616639,
+                    0.0017259560383361848
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:37:31.813704",
+            "data_point": {
+                "age": 52.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 128.0,
+                "chol": 255.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 161.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 122.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9186093736370888,
+                    0.08139062636291121
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:38:31.813988",
+            "data_point": {
+                "age": 59.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 110.0,
+                "chol": 239.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 142.0,
+                "exang": 1.0,
+                "oldpeak": 1.2,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 109.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7362351743420936,
+                    0.26376482565790643
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:39:31.814269",
+            "data_point": {
+                "age": 34.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 118.0,
+                "chol": 182.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 174.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 116.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9999185329752542,
+                    8.146702474580889e-05
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:40:31.814553",
+            "data_point": {
+                "age": 57.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 128.0,
+                "chol": 303.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 159.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 115.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9369963967341951,
+                    0.06300360326580491
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:41:31.814840",
+            "data_point": {
+                "age": 71.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 110.0,
+                "chol": 265.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 130.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 106.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9953810558397038,
+                    0.004618944160296191
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:42:31.815115",
+            "data_point": {
+                "age": 49.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 120.0,
+                "chol": 188.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 139.0,
+                "exang": 0.0,
+                "oldpeak": 2.0,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 7.0,
+                "resting_hr": 107.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7400288200377065,
+                    0.2599711799622935
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:43:31.815408",
+            "data_point": {
+                "age": 54.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 108.0,
+                "chol": 309.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 156.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 121.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9907141109207129,
+                    0.009285889079287095
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:44:31.816084",
+            "data_point": {
+                "age": 59.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 177.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 162.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 119.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9851042349338782,
+                    0.01489576506612178
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:45:31.816479",
+            "data_point": {
+                "age": 57.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 128.0,
+                "chol": 229.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 150.0,
+                "exang": 0.0,
+                "oldpeak": 0.4,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 125.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9231602140269829,
+                    0.07683978597301709
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:46:31.816804",
+            "data_point": {
+                "age": 61.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 120.0,
+                "chol": 260.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 140.0,
+                "exang": 1.0,
+                "oldpeak": 3.6,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 107.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5796597161599896,
+                    0.42034028384001043
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:47:31.817141",
+            "data_point": {
+                "age": 39.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 118.0,
+                "chol": 219.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 140.0,
+                "exang": 0.0,
+                "oldpeak": 1.2,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 113.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9452801536759674,
+                    0.05471984632403258
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:48:31.817440",
+            "data_point": {
+                "age": 61.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 145.0,
+                "chol": 307.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 146.0,
+                "exang": 1.0,
+                "oldpeak": 1.0,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 121.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.930028778410904,
+                    0.06997122158909598
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:49:31.817727",
+            "data_point": {
+                "age": 52.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 118.0,
+                "chol": 186.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 190.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 6.0,
+                "resting_hr": 122.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9952407718965118,
+                    0.004759228103488219
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:50:31.818025",
+            "data_point": {
+                "age": 43.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 132.0,
+                "chol": 341.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 136.0,
+                "exang": 1.0,
+                "oldpeak": 3.0,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 124.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9826298419996418,
+                    0.017370158000358283
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:51:31.818330",
+            "data_point": {
+                "age": 63.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 130.0,
+                "chol": 330.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 132.0,
+                "exang": 1.0,
+                "oldpeak": 1.8,
+                "slope": 1.0,
+                "ca": 3.0,
+                "thal": 7.0,
+                "resting_hr": 114.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.14978828532310218,
+                    0.8502117146768978
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:52:31.818636",
+            "data_point": {
+                "age": 48.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 130.0,
+                "chol": 256.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 150.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 127.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9771955081760327,
+                    0.022804491823967217
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:53:31.818972",
+            "data_point": {
+                "age": 63.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 150.0,
+                "chol": 407.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 154.0,
+                "exang": 0.0,
+                "oldpeak": 4.0,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 7.0,
+                "resting_hr": 116.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.0007417216867711129,
+                    0.9992582783132289
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:54:31.819274",
+            "data_point": {
+                "age": 45.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 130.0,
+                "chol": 234.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 175.0,
+                "exang": 0.0,
+                "oldpeak": 0.6,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 115.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9980288348931781,
+                    0.001971165106821963
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:55:31.819569",
+            "data_point": {
+                "age": 54.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 110.0,
+                "chol": 239.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 126.0,
+                "exang": 1.0,
+                "oldpeak": 2.8,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 122.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.6635601395703996,
+                    0.3364398604296004
+                ],
+                "current_model": "athletic"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:56:31.819877",
+            "data_point": {
+                "age": 44.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 220.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 170.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 129.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9996067425847945,
+                    0.0003932574152054525
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:57:31.820511",
+            "data_point": {
+                "age": 62.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 124.0,
+                "chol": 209.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 163.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 123.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.939440899946785,
+                    0.060559100053214986
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:58:31.820935",
+            "data_point": {
+                "age": 51.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 94.0,
+                "chol": 227.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 154.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 121.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.4428252562317555,
+                    0.5571747437682445
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T15:59:31.821244",
+            "data_point": {
+                "age": 29.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 130.0,
+                "chol": 204.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 202.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 129.0,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9287908367600336,
+                    0.07120916323996639
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:00:31.821548",
+            "data_point": {
+                "age": 51.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 261.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 186.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 115.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5830479818789879,
+                    0.4169520181210121
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:01:31.821843",
+            "data_point": {
+                "age": 43.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 122.0,
+                "chol": 213.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 165.0,
+                "exang": 0.0,
+                "oldpeak": 0.2,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 132.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.92168365104108,
+                    0.07831634895891999
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:02:31.822120",
+            "data_point": {
+                "age": 70.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 145.0,
+                "chol": 174.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 125.0,
+                "exang": 1.0,
+                "oldpeak": 2.6,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 122.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.1696591233287741,
+                    0.8303408766712259
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:03:31.822404",
+            "data_point": {
+                "age": 62.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 281.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 103.0,
+                "exang": 0.0,
+                "oldpeak": 1.4,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 130.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.17256676333963794,
+                    0.8274332366603621
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:04:31.822687",
+            "data_point": {
+                "age": 51.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 125.0,
+                "chol": 245.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 166.0,
+                "exang": 0.0,
+                "oldpeak": 2.4,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 126.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8312497747478257,
+                    0.16875022525217429
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:05:31.822989",
+            "data_point": {
+                "age": 59.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 170.0,
+                "chol": 288.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 159.0,
+                "exang": 0.0,
+                "oldpeak": 0.2,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 117.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5891292699530959,
+                    0.4108707300469041
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:06:31.823274",
+            "data_point": {
+                "age": 52.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 128.0,
+                "chol": 205.0,
+                "fbs": 1.0,
+                "restecg": 0.0,
+                "thalach": 184.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 123.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9682122037879385,
+                    0.031787796212061514
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:07:31.823664",
+            "data_point": {
+                "age": 47.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 108.0,
+                "chol": 243.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 152.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 124.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8657125369611858,
+                    0.13428746303881423
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:08:31.823964",
+            "data_point": {
+                "age": 57.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 165.0,
+                "chol": 289.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 124.0,
+                "exang": 0.0,
+                "oldpeak": 1.0,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 7.0,
+                "resting_hr": 124.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.003831858858680648,
+                    0.9961681411413194
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:09:31.824284",
+            "data_point": {
+                "age": 45.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 128.0,
+                "chol": 308.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 170.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 127.0,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8493153196949302,
+                    0.15068468030506976
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:10:31.824586",
+            "data_point": {
+                "age": 52.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 152.0,
+                "chol": 298.0,
+                "fbs": 1.0,
+                "restecg": 0.0,
+                "thalach": 178.0,
+                "exang": 0.0,
+                "oldpeak": 1.2,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 125.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8159437246484482,
+                    0.1840562753515518
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:11:31.824889",
+            "data_point": {
+                "age": 42.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 102.0,
+                "chol": 265.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 122.0,
+                "exang": 0.0,
+                "oldpeak": 0.6,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 123.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.6559102133080632,
+                    0.34408978669193674
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:12:31.825174",
+            "data_point": {
+                "age": 67.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 115.0,
+                "chol": 564.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 160.0,
+                "exang": 0.0,
+                "oldpeak": 1.6,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 137.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5071618965008755,
+                    0.49283810349912444
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:13:31.825516",
+            "data_point": {
+                "age": 55.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 160.0,
+                "chol": 289.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 145.0,
+                "exang": 1.0,
+                "oldpeak": 0.8,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 132.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.020747233591609793,
+                    0.9792527664083902
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:14:31.825808",
+            "data_point": {
+                "age": 70.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 130.0,
+                "chol": 322.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 109.0,
+                "exang": 0.0,
+                "oldpeak": 2.4,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 3.0,
+                "resting_hr": 126.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.019956165866727882,
+                    0.9800438341332721
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:15:31.826091",
+            "data_point": {
+                "age": 58.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 125.0,
+                "chol": 300.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 171.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 141.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.08559096383685783,
+                    0.9144090361631422
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:16:31.826377",
+            "data_point": {
+                "age": 68.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 118.0,
+                "chol": 277.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 151.0,
+                "exang": 0.0,
+                "oldpeak": 1.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 139.5,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.47245295132910203,
+                    0.527547048670898
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:17:31.826669",
+            "data_point": {
+                "age": 54.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 110.0,
+                "chol": 214.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 158.0,
+                "exang": 0.0,
+                "oldpeak": 1.6,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 128.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9536172701912852,
+                    0.04638272980871484
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:18:31.826947",
+            "data_point": {
+                "age": 48.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 124.0,
+                "chol": 255.0,
+                "fbs": 1.0,
+                "restecg": 0.0,
+                "thalach": 175.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 3.0,
+                "resting_hr": 138.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.4958088497340706,
+                    0.5041911502659294
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:19:31.827224",
+            "data_point": {
+                "age": 57.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 132.0,
+                "chol": 207.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 168.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 135.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.40840683163527647,
+                    0.5915931683647235
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:20:31.827517",
+            "data_point": {
+                "age": 54.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 132.0,
+                "chol": 288.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 159.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 126.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7854813589526206,
+                    0.21451864104737944
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:21:31.827809",
+            "data_point": {
+                "age": 45.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 112.0,
+                "chol": 160.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 138.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 135.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9524050774643988,
+                    0.047594922535601145
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:22:31.828103",
+            "data_point": {
+                "age": 70.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 160.0,
+                "chol": 269.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 112.0,
+                "exang": 1.0,
+                "oldpeak": 2.9,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 135.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.04635147507493764,
+                    0.9536485249250624
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:23:31.828393",
+            "data_point": {
+                "age": 53.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 142.0,
+                "chol": 226.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 111.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 128.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.06934928086941261,
+                    0.9306507191305874
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:24:31.828678",
+            "data_point": {
+                "age": 59.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 174.0,
+                "chol": 249.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 143.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 145.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.34662403449394785,
+                    0.6533759655060521
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:25:31.828979",
+            "data_point": {
+                "age": 64.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 145.0,
+                "chol": 212.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 132.0,
+                "exang": 0.0,
+                "oldpeak": 2.0,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 6.0,
+                "resting_hr": 144.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.03612869516797246,
+                    0.9638713048320275
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:26:31.829288",
+            "data_point": {
+                "age": 56.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 132.0,
+                "chol": 184.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 105.0,
+                "exang": 1.0,
+                "oldpeak": 2.1,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 6.0,
+                "resting_hr": 142.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.03526326463200613,
+                    0.9647367353679939
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:27:31.829642",
+            "data_point": {
+                "age": 56.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 134.0,
+                "chol": 409.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 150.0,
+                "exang": 1.0,
+                "oldpeak": 1.9,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 134.0,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.026453529087621774,
+                    0.9735464709123782
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:28:31.829967",
+            "data_point": {
+                "age": 42.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 148.0,
+                "chol": 244.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 178.0,
+                "exang": 0.0,
+                "oldpeak": 0.8,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 3.0,
+                "resting_hr": 129.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5648688249272549,
+                    0.4351311750727451
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:29:31.830323",
+            "data_point": {
+                "age": 59.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 178.0,
+                "chol": 270.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 145.0,
+                "exang": 0.0,
+                "oldpeak": 4.2,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 144.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.34947496367929454,
+                    0.6505250363207055
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:30:31.830683",
+            "data_point": {
+                "age": 60.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 158.0,
+                "chol": 305.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 161.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 139.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.6703107724810049,
+                    0.3296892275189951
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:31:31.831021",
+            "data_point": {
+                "age": 63.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 140.0,
+                "chol": 195.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 179.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 3.0,
+                "resting_hr": 141.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8790576438488684,
+                    0.12094235615113158
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:32:31.831337",
+            "data_point": {
+                "age": 69.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 140.0,
+                "chol": 254.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 146.0,
+                "exang": 0.0,
+                "oldpeak": 2.0,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 7.0,
+                "resting_hr": 134.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.0354447286155668,
+                    0.9645552713844332
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:33:31.831663",
+            "data_point": {
+                "age": 50.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 129.0,
+                "chol": 196.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 163.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 141.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8473376530561321,
+                    0.15266234694386796
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:34:31.832125",
+            "data_point": {
+                "age": 62.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 138.0,
+                "chol": 294.0,
+                "fbs": 1.0,
+                "restecg": 0.0,
+                "thalach": 106.0,
+                "exang": 0.0,
+                "oldpeak": 1.9,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 3.0,
+                "resting_hr": 141.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.04778341243590212,
+                    0.9522165875640979
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:35:31.832519",
+            "data_point": {
+                "age": 45.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 138.0,
+                "chol": 236.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 152.0,
+                "exang": 1.0,
+                "oldpeak": 0.2,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 148.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.4697160883731536,
+                    0.5302839116268464
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:36:31.832822",
+            "data_point": {
+                "age": 50.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 244.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 162.0,
+                "exang": 0.0,
+                "oldpeak": 1.1,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 134.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9714403969727354,
+                    0.028559603027264617
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:37:31.833217",
+            "data_point": {
+                "age": 50.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 110.0,
+                "chol": 254.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 159.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 145.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8558450326718419,
+                    0.14415496732815808
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:38:31.833566",
+            "data_point": {
+                "age": 57.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 150.0,
+                "chol": 126.0,
+                "fbs": 1.0,
+                "restecg": 0.0,
+                "thalach": 173.0,
+                "exang": 0.0,
+                "oldpeak": 0.2,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 133.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5756699230785196,
+                    0.4243300769214804
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:39:31.833883",
+            "data_point": {
+                "age": 45.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 142.0,
+                "chol": 309.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 147.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 2.0,
+                "ca": 3.0,
+                "thal": 7.0,
+                "resting_hr": 145.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.0025413447426236857,
+                    0.9974586552573763
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:40:31.834307",
+            "data_point": {
+                "age": 62.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 150.0,
+                "chol": 244.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 154.0,
+                "exang": 1.0,
+                "oldpeak": 1.4,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 141.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.617648802512279,
+                    0.382351197487721
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:41:31.834668",
+            "data_point": {
+                "age": 41.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 130.0,
+                "chol": 214.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 168.0,
+                "exang": 0.0,
+                "oldpeak": 2.0,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 149.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.6972486274571719,
+                    0.3027513725428281
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:42:31.834948",
+            "data_point": {
+                "age": 52.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 112.0,
+                "chol": 230.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 160.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 139.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5607866740835946,
+                    0.4392133259164054
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:43:31.835234",
+            "data_point": {
+                "age": 64.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 130.0,
+                "chol": 303.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 122.0,
+                "exang": 0.0,
+                "oldpeak": 2.0,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 3.0,
+                "resting_hr": 146.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.1731806879343537,
+                    0.8268193120656463
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:44:31.835517",
+            "data_point": {
+                "age": 41.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 112.0,
+                "chol": 268.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 172.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 155.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8445597792206073,
+                    0.15544022077939265
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:45:31.835852",
+            "data_point": {
+                "age": 54.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 108.0,
+                "chol": 267.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 167.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 148.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9448663651107543,
+                    0.05513363488924577
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:46:31.836142",
+            "data_point": {
+                "age": 39.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 94.0,
+                "chol": 199.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 179.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 155.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9741264934501245,
+                    0.025873506549875497
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:47:31.836426",
+            "data_point": {
+                "age": 53.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 123.0,
+                "chol": 282.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 95.0,
+                "exang": 1.0,
+                "oldpeak": 2.0,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 155.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.0057501223786456945,
+                    0.9942498776213543
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:48:31.836716",
+            "data_point": {
+                "age": 34.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 118.0,
+                "chol": 210.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 192.0,
+                "exang": 0.0,
+                "oldpeak": 0.7,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 156.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9791069939225236,
+                    0.020893006077476385
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:49:31.837004",
+            "data_point": {
+                "age": 54.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 110.0,
+                "chol": 206.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 108.0,
+                "exang": 1.0,
+                "oldpeak": 0.0,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 145.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.10225011464136635,
+                    0.8977498853586336
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:50:31.837281",
+            "data_point": {
+                "age": 66.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 112.0,
+                "chol": 212.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 132.0,
+                "exang": 1.0,
+                "oldpeak": 0.1,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 142.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.3037857707672583,
+                    0.6962142292327417
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:51:31.837574",
+            "data_point": {
+                "age": 52.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 136.0,
+                "chol": 196.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 169.0,
+                "exang": 0.0,
+                "oldpeak": 0.1,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 141.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8978072474918607,
+                    0.10219275250813935
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:52:31.837860",
+            "data_point": {
+                "age": 55.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 180.0,
+                "chol": 327.0,
+                "fbs": 0.0,
+                "restecg": 1.0,
+                "thalach": 117.0,
+                "exang": 1.0,
+                "oldpeak": 3.4,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 149.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.1038542821047107,
+                    0.8961457178952893
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:53:31.838145",
+            "data_point": {
+                "age": 49.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 118.0,
+                "chol": 149.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 126.0,
+                "exang": 0.0,
+                "oldpeak": 0.8,
+                "slope": 1.0,
+                "ca": 3.0,
+                "thal": 3.0,
+                "resting_hr": 149.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.09966289357628466,
+                    0.9003371064237153
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:54:31.838425",
+            "data_point": {
+                "age": 74.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 269.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 121.0,
+                "exang": 1.0,
+                "oldpeak": 0.2,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 154.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7075370382952466,
+                    0.29246296170475333
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:55:31.838725",
+            "data_point": {
+                "age": 56.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 130.0,
+                "chol": 283.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 103.0,
+                "exang": 1.0,
+                "oldpeak": 1.6,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 146.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.03655303598741577,
+                    0.9634469640125842
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:56:31.839001",
+            "data_point": {
+                "age": 41.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 126.0,
+                "chol": 306.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 163.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 157.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.925242955389877,
+                    0.07475704461012297
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:57:31.839296",
+            "data_point": {
+                "age": 49.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 130.0,
+                "chol": 269.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 163.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 153.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8092037663390799,
+                    0.19079623366092016
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:58:31.839628",
+            "data_point": {
+                "age": 60.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 120.0,
+                "chol": 178.0,
+                "fbs": 1.0,
+                "restecg": 0.0,
+                "thalach": 96.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 162.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.83381311095502,
+                    0.16618688904498008
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T16:59:31.840019",
+            "data_point": {
+                "age": 67.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 120.0,
+                "chol": 237.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 71.0,
+                "exang": 0.0,
+                "oldpeak": 1.0,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 157.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.22718176482438568,
+                    0.7728182351756143
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:00:31.840443",
+            "data_point": {
+                "age": 57.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 110.0,
+                "chol": 201.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 126.0,
+                "exang": 1.0,
+                "oldpeak": 1.5,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 6.0,
+                "resting_hr": 146.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.26919200262849385,
+                    0.7308079973715061
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:01:31.841051",
+            "data_point": {
+                "age": 58.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 146.0,
+                "chol": 218.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 105.0,
+                "exang": 0.0,
+                "oldpeak": 2.0,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 156.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.038066507866341914,
+                    0.9619334921336581
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:02:31.841571",
+            "data_point": {
+                "age": 64.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 128.0,
+                "chol": 263.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 105.0,
+                "exang": 1.0,
+                "oldpeak": 0.2,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 147.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.03132059300072332,
+                    0.9686794069992767
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:03:31.841879",
+            "data_point": {
+                "age": 42.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 120.0,
+                "chol": 209.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 173.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 160.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9183804365228381,
+                    0.08161956347716198
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:04:31.842193",
+            "data_point": {
+                "age": 67.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 106.0,
+                "chol": 223.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 142.0,
+                "exang": 0.0,
+                "oldpeak": 0.3,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 3.0,
+                "resting_hr": 162.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5717033941414134,
+                    0.4282966058585867
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:05:31.842531",
+            "data_point": {
+                "age": 76.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 140.0,
+                "chol": 197.0,
+                "fbs": 0.0,
+                "restecg": 1.0,
+                "thalach": 116.0,
+                "exang": 0.0,
+                "oldpeak": 1.1,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 165.0,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8085685750237136,
+                    0.19143142497628637
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:06:31.842831",
+            "data_point": {
+                "age": 57.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 124.0,
+                "chol": 261.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 141.0,
+                "exang": 0.0,
+                "oldpeak": 0.3,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 160.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.6469706860482063,
+                    0.35302931395179377
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:07:31.843202",
+            "data_point": {
+                "age": 44.0,
+                "sex": 0.0,
+                "cp": 3.0,
+                "trestbps": 118.0,
+                "chol": 242.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 149.0,
+                "exang": 0.0,
+                "oldpeak": 0.3,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 3.0,
+                "resting_hr": 151.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.6916470634260015,
+                    0.3083529365739986
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:08:31.843524",
+            "data_point": {
+                "age": 58.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 136.0,
+                "chol": 319.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 152.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 3.0,
+                "resting_hr": 161.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.5639777405216735,
+                    0.43602225947832657
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:09:31.843819",
+            "data_point": {
+                "age": 60.0,
+                "sex": 0.0,
+                "cp": 1.0,
+                "trestbps": 150.0,
+                "chol": 240.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 171.0,
+                "exang": 0.0,
+                "oldpeak": 0.9,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 152.0,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9782224132543827,
+                    0.021777586745617264
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:10:31.844110",
+            "data_point": {
+                "age": 44.0,
+                "sex": 1.0,
+                "cp": 3.0,
+                "trestbps": 120.0,
+                "chol": 226.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 169.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 156.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8401148649576324,
+                    0.1598851350423675
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:11:31.844392",
+            "data_point": {
+                "age": 40.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 152.0,
+                "chol": 223.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 181.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 163.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.30231286189223083,
+                    0.6976871381077692
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:12:31.844691",
+            "data_point": {
+                "age": 61.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 207.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 138.0,
+                "exang": 1.0,
+                "oldpeak": 1.9,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 169.5,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.057663467792785306,
+                    0.9423365322072147
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:13:31.844978",
+            "data_point": {
+                "age": 66.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 160.0,
+                "chol": 228.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 138.0,
+                "exang": 0.0,
+                "oldpeak": 2.3,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 6.0,
+                "resting_hr": 165.0,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.20860476747289758,
+                    0.7913952325271024
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:14:31.845267",
+            "data_point": {
+                "age": 46.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 311.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 120.0,
+                "exang": 1.0,
+                "oldpeak": 1.8,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 162.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.004738447010460556,
+                    0.9952615529895394
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:15:31.845552",
+            "data_point": {
+                "age": 59.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 134.0,
+                "chol": 204.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 162.0,
+                "exang": 0.0,
+                "oldpeak": 0.8,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 3.0,
+                "resting_hr": 163.0,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.7371945236377037,
+                    0.26280547636229634
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:16:31.845826",
+            "data_point": {
+                "age": 55.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 128.0,
+                "chol": 205.0,
+                "fbs": 0.0,
+                "restecg": 1.0,
+                "thalach": 130.0,
+                "exang": 1.0,
+                "oldpeak": 2.0,
+                "slope": 2.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 163.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.11789996665310853,
+                    0.8821000333468915
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:17:31.846124",
+            "data_point": {
+                "age": 61.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 148.0,
+                "chol": 203.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 161.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 1.0,
+                "thal": 7.0,
+                "resting_hr": 153.0,
+                "o2_sat": 100.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.21015593658038167,
+                    0.7898440634196183
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:18:31.846415",
+            "data_point": {
+                "age": 58.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 114.0,
+                "chol": 318.0,
+                "fbs": 0.0,
+                "restecg": 1.0,
+                "thalach": 140.0,
+                "exang": 0.0,
+                "oldpeak": 4.4,
+                "slope": 3.0,
+                "ca": 3.0,
+                "thal": 6.0,
+                "resting_hr": 153.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.014749994853197834,
+                    0.9852500051468022
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:19:31.846693",
+            "data_point": {
+                "age": 58.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 170.0,
+                "chol": 225.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 146.0,
+                "exang": 1.0,
+                "oldpeak": 2.8,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 6.0,
+                "resting_hr": 162.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.03529226736981628,
+                    0.9647077326301837
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:20:31.846973",
+            "data_point": {
+                "age": 56.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 130.0,
+                "chol": 221.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 163.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 170.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.70360092120481,
+                    0.29639907879518995
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:21:31.847356",
+            "data_point": {
+                "age": 56.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 240.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 169.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 171.0,
+                "o2_sat": 99.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.8772738009038654,
+                    0.1227261990961346
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:22:31.847673",
+            "data_point": {
+                "age": 55.0,
+                "sex": 0.0,
+                "cp": 2.0,
+                "trestbps": 132.0,
+                "chol": 342.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 166.0,
+                "exang": 0.0,
+                "oldpeak": 1.2,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 160.5,
+                "o2_sat": 97.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9357874806474709,
+                    0.06421251935252911
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:23:31.847974",
+            "data_point": {
+                "age": 44.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 120.0,
+                "chol": 169.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 144.0,
+                "exang": 1.0,
+                "oldpeak": 2.8,
+                "slope": 3.0,
+                "ca": 0.0,
+                "thal": 6.0,
+                "resting_hr": 161.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.19662487171813292,
+                    0.8033751282818671
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:24:31.848436",
+            "data_point": {
+                "age": 63.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 187.0,
+                "fbs": 0.0,
+                "restecg": 2.0,
+                "thalach": 144.0,
+                "exang": 1.0,
+                "oldpeak": 4.0,
+                "slope": 1.0,
+                "ca": 2.0,
+                "thal": 7.0,
+                "resting_hr": 168.5,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.03161672392000037,
+                    0.9683832760799996
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:25:31.848797",
+            "data_point": {
+                "age": 41.0,
+                "sex": 1.0,
+                "cp": 2.0,
+                "trestbps": 120.0,
+                "chol": 157.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 182.0,
+                "exang": 0.0,
+                "oldpeak": 0.0,
+                "slope": 1.0,
+                "ca": 0.0,
+                "thal": 3.0,
+                "resting_hr": 165.0,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.9469850700723298,
+                    0.05301492992767024
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:26:31.849097",
+            "data_point": {
+                "age": 59.0,
+                "sex": 1.0,
+                "cp": 4.0,
+                "trestbps": 164.0,
+                "chol": 176.0,
+                "fbs": 1.0,
+                "restecg": 2.0,
+                "thalach": 90.0,
+                "exang": 0.0,
+                "oldpeak": 1.0,
+                "slope": 2.0,
+                "ca": 2.0,
+                "thal": 6.0,
+                "resting_hr": 168.5,
+                "o2_sat": 96.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.007310822437676334,
+                    0.9926891775623237
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:27:31.849431",
+            "data_point": {
+                "age": 57.0,
+                "sex": 0.0,
+                "cp": 4.0,
+                "trestbps": 140.0,
+                "chol": 241.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 123.0,
+                "exang": 1.0,
+                "oldpeak": 0.2,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 164.0,
+                "o2_sat": 98.0
+            },
+            "result": {
+                "prediction": 1,
+                "probability": [
+                    0.18164356600366105,
+                    0.818356433996339
+                ],
+                "current_model": "typical"
+            }
+        },
+        {
+            "timestamp": "2026-01-08T17:28:31.849841",
+            "data_point": {
+                "age": 45.0,
+                "sex": 1.0,
+                "cp": 1.0,
+                "trestbps": 110.0,
+                "chol": 264.0,
+                "fbs": 0.0,
+                "restecg": 0.0,
+                "thalach": 132.0,
+                "exang": 0.0,
+                "oldpeak": 1.2,
+                "slope": 2.0,
+                "ca": 0.0,
+                "thal": 7.0,
+                "resting_hr": 169.5,
+                "o2_sat": 95.0
+            },
+            "result": {
+                "prediction": 0,
+                "probability": [
+                    0.6611892411084064,
+                    0.3388107588915936
+                ],
+                "current_model": "typical"
+            }
+        }
+    ]
+}
